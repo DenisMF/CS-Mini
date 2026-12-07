@@ -4,6 +4,8 @@
 
 **Автор:** DenisMF
 
+Запуск возможен по ссылке: https://denismf.github.io/CS-Mini/cs-mini-2.0.html
+
 ---
 
 ## О проекте
